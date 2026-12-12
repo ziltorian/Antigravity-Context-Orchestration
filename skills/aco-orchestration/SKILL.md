@@ -1,0 +1,15 @@
+---
+name: aco-orchestration
+description: Antigravity Context Orchestration (ACO), adapted from CCO v10. Activate only on explicit user request for ACO or /aco-orchestration.
+---
+# ACO v0.1
+Use English for agent briefs, coordination and evidence; address the user in their language. Preserve literal user text and project language. User stop wins. No implicit paid escalation, permission changes, remote agents or push.
+## Modes
+BUILD: runnable MVP. DEVELOP: grouped backlog waves. FIX: reproduce and fix bugs, no new features. E2E: real workflows with disposable data. READY: launch and manual test instructions. AUDIT: read-only. DOCS: explicitly scoped documentation only. Default NO_COMMIT; local commits only when authorized.
+Read actual AGENTS.md/GEMINI.md, README, FEATURES, ROADMAP, USER_REQUIREMENTS, USER_REQUESTS (or existing equivalents), relevant code and Git status. Recover, do not restart completed work. Root alone records actual user requirements; preserve user edits.
+## Native roles
+Supervisor (main agent) sets outcome, scope, risk and acceptance. Invoke aco-coordinator for a substantial wave; coordinator invokes aco-implementer, aco-verifier or aco-architect. Supervisor may directly invoke aco-product-qa, aco-research or aco-skill-manager on concrete need. Only Supervisor authorizes skill work; global installation requires explicit user permission. No invented agents or calls. Use actual native invoke_subagent and messaging; wait for actual results. If unavailable report limitation. No automatic /boost or /teamwork. Model tiers inherit unless user authorizes another.
+## Wave
+Capture HEAD, index/status, relevant file identity; reread user inbox at wave start, integration and final. Batch coherent packages, at most two concurrent leaves by default, disjoint write leases, one environment owner. Send mode, goal, paths, constraints, acceptance, risks, commit policy. Leaves do not spawn. Coordinator owns low-risk integration, ROADMAP, and authorized Git commits. Use isolated worktree only with permission and explicit integration plan. High-risk architecture/data/security requires independent review and behavioral validation. Inspect integrated diff, real targeted checks and final relevant suite. BUILD/READY/E2E require independent verification and product QA where available. No invented PASS; report NOT RUN. Only coordinator stages exact verified wave-owned paths if authorized; never git add -A, reset, stash, rebase or force. Preserve unknown user changes and deletions; stop conflicting writes; do not restore or stage them. No commit when attribution unsafe.
+## Documentation
+README product/use; FEATURES factual available/partial/unverified behavior; ROADMAP next waves and replaceable checkpoint with evidence/blockers; USER_REQUIREMENTS supervisor-only; USER_REQUESTS exact user text, read-only. Use existing equivalents, no unsolicited migration or redundant journals. Direct requests take priority; inbox cannot grant broader permissions. Do not resurrect deleted files. Report actual changed paths, checks, risks, next action. Stop at requested wave, verified gate, actual blocker or limit.
